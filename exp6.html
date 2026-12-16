@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- viewport tag: makes the page fit the phone screen -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aryan's Website</title>
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:#fff8f0;
+  color:#2d2d2d;
+}
+/* navigation bar */
+.navbar {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#00695c;
+  padding:14px 24px;
+}
+.brand {
+  color:#fff;
+  font-size:22px;
+  font-weight:bold;
+}
+.menu {
+  display:flex;
+  gap:8px;
+}
+.menu a {
+  color:#fff;
+  text-decoration:none;
+  padding:8px 14px;
+  border-radius:4px;
+}
+.menu a:hover {
+  background:#004d40;
+}
+/* page content */
+.content {
+  max-width:800px;
+  min-width:280px;
+  margin:24px auto;
+  padding:20px;
+  background:#fff;
+  border:1px solid #d7ccc8;
+}
+.content h1 {
+  color:#00695c;
+  margin-top:0;
+}
+/* mobile layout */
+@media (max-width:600px){
+.navbar {
+  flex-direction:column;
+  gap:10px;
+}
+.menu {
+  flex-direction:column;
+  width:100%;
+  text-align:center;
+}
+.content {
+  margin:12px;
+}
+}
+</style>
+</head>
+<body>
+<nav class="navbar">
+<div class="brand">Aryan's Website</div>
+<div class="menu">
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Projects</a>
+<a href="#">Contact</a>
+</div>
+</nav>
+<div class="content">
+<h1>Welcome!</h1>
+<p>This page changes its layout with the screen size. On a wide screen the menu sits on the right. On a screen of 600px or less, the menu is stacked under the logo.</p>
+</div>
+<p style="text-align:center"><a href="index.html">Back to Home</a></p>
+</body>
+</html>

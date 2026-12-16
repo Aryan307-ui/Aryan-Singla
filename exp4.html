@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aryan's Portfolio - CSS Selectors</title>
+<!-- External CSS -->
+<link rel="stylesheet" href="exp4.css">
+<!-- Internal CSS -->
+<style>
+p { color: #1565c0; }                 /* element selector */
+.highlight { background: #fff3b0; }   /* class selector   */
+#intro { color: #2e7d32; }            /* ID selector      */
+#alert { color: #2e7d32; }            /* ID selector      */
+.rule {
+  font-size: 15px;
+}
+h2 { color: #6a1b9a; }                /* beats the external h2 rule (later) */
+</style>
+</head>
+<body>
+<h1>Aryan's Portfolio</h1>
+<h2>CSS Rule Test</h2>
+<p>1. Plain paragraph: internal element selector (blue) wins over external p (grey).</p>
+<p class="highlight">2. Class selector: internal .highlight gives the yellow background.</p>
+<p id="intro" class="highlight">3. ID selector: #intro (green) beats the p rule and the class rule.</p>
+<p id="alert" style="color: crimson;">4. Inline style: crimson beats the #alert ID rule.</p>
+<p class="box">5. This box gets its border and padding from the external file only.</p>
+<p class="rule">6. Same selector in both files? The one written later wins.</p>
+<footer>Aryan Singla | CSS Practical</footer>
+<p style="text-align:center"><a href="index.html">Back to Home</a></p>
+</body>
+</html>

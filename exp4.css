@@ -1,0 +1,15 @@
+/* styles.css - external stylesheet */
+body {
+  font-family: "Trebuchet MS", sans-serif;
+  background: #f3eefb;
+  width: 640px;
+  max-width: 92%;
+  margin: 20px auto;
+}
+h1 { color: #ffffff; background: #6a1b9a; padding: 12px; text-align: center; }
+h2 { color: #ad1457; border-bottom: 2px solid #6a1b9a; }
+p { color: #616161; }                          /* grey: loses to internal p */
+#intro { color: #ef6c00; font-weight: bold; }  /* orange: loses to the internal #intro */
+.box { border: 2px dashed #6a1b9a; padding: 10px; background: white; }
+.rule { font-size: 20px; }                     /* later internal rule overrides this */
+footer { text-align: center; font-size: 13px; margin-top: 18px; }

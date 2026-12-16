@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aryan's Fun Corner</title>
+<style>
+body {
+  margin:0;
+  padding:30px;
+  font-family:"Comic Sans MS","Trebuchet MS",sans-serif;
+  background:#1e1b3a;
+  color:#f5f0ff;
+  text-align:center;
+}
+/* ::after adds a line under the heading */
+h1::after {
+  content:"";
+  display:block;
+  width:90px;
+  height:4px;
+  margin:8px auto 0;
+  background:#ffca28;
+}
+/* ::before adds a badge before each tip */
+.tip {
+  width:480px;
+  max-width:100%;
+  box-sizing:border-box;
+  margin:18px auto;
+  padding:12px 16px;
+  background:#2f2a5a;
+  border-radius:8px;
+  text-align:left;
+}
+.tip::before {
+  content:"TIP";
+  background:#ffca28;
+  color:#1e1b3a;
+  font-weight:bold;
+  padding:2px 8px;
+  margin-right:10px;
+  border-radius:10px;
+}
+/* hover and active on a button + transition */
+.btn {
+  padding:12px 26px;
+  font-size:16px;
+  color:white;
+  background:#7e57c2;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  transition:background .4s,transform .4s;
+}
+.btn:hover {
+  background:#ec407a;
+  transform:scale(1.12);
+}
+.btn:active {
+  background:#c2185b;
+  transform:scale(.95);
+}
+/* hover on a card */
+.card {
+  width:260px;
+  margin:24px auto;
+  padding:16px;
+  background:#3a3470;
+  border:2px solid transparent;
+  transition:border-color .4s;
+}
+.card:hover {
+  border-color:#ffca28;
+}
+/* keyframe animation */
+.pulse {
+  width:60px;
+  height:60px;
+  margin:24px auto;
+  border-radius:50%;
+  background:#26c6da;
+  animation:pulse 1.6s ease-in-out infinite;
+}
+@keyframes pulse{0%{transform:scale(1);opacity:1}50%{transform:scale(1.5);opacity:.35}100%{transform:scale(1);opacity:1}}
+.welcome {
+  animation:fadeIn 3s ease-in 1;
+}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+</style>
+</head>
+<body>
+<h1>Aryan's Fun Corner</h1>
+<p class="welcome">Move the mouse over the button and the card.</p>
+<div class="tip">Hover effects should be small and simple.</div>
+<div class="tip">Pseudo-elements add content without changing the HTML.</div>
+<button class="btn">Hover or click me</button>
+<div class="card">I get a yellow border on hover.</div>
+<div class="pulse"></div>
+<p style="text-align:center"><a href="index.html">Back to Home</a></p>
+</body>
+</html>
