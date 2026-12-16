@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How the Web Works - Aryan's Web Lab</title>
+<style>
+body {
+  margin:0;
+  font-family:Verdana,sans-serif;
+  background:#f4f1fa;
+  color:#2b2540;
+}
+header {
+  background:#4b3b8f;
+  color:#fff;
+  padding:18px 30px;
+}
+header h1 {
+  margin:0;
+  font-size:26px;
+}
+header p {
+  margin:4px 0 0;
+  font-size:14px;
+}
+section {
+  background:#fff;
+  padding:16px 20px;
+  border-radius:6px;
+  border-left:6px solid #7a62d6;
+  margin:16px 30px;
+}
+h2 {
+  margin-top:0;
+  font-size:19px;
+  color:#4b3b8f;
+}
+.diagram {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.box {
+  width:150px;
+  padding:14px 8px;
+  text-align:center;
+  border-radius:8px;
+  font-weight:bold;
+}
+.client {
+  background:#d9f0e3;
+  border:2px solid #2f8f5b;
+}
+.server {
+  background:#fde6d4;
+  border:2px solid #d9732a;
+}
+.arrows {
+  text-align:center;
+  font-size:14px;
+  line-height:1.9;
+}
+pre {
+  background:#2b2540;
+  color:#f1e9ff;
+  padding:10px 14px;
+  border-radius:5px;
+  font-size:13px;
+}
+table {
+  width:100%;
+  border-collapse:collapse;
+  font-size:14px;
+}
+th,td {
+  border:1px solid #b9aee0;
+  padding:6px 10px;
+  text-align:left;
+}
+th {
+  background:#e6defa;
+}
+.two {
+  display:flex;
+  gap:16px;
+}
+.two div {
+  flex:1;
+  background:#f4f1fa;
+  padding:8px 12px;
+  border-radius:5px;
+}
+footer {
+  text-align:center;
+  padding:14px;
+  font-size:13px;
+}
+</style>
+</head>
+<body>
+<header><h1>Aryan's Web Lab</h1><p>Experiment 1: Client-Server Architecture and HTTP</p></header>
+<section><h2>1. Client and Server</h2>
+<div class="diagram">
+<div class="box client">CLIENT<br>(Web Browser)</div>
+<div class="arrows">HTTP Request &rarr;<br>&larr; HTTP Response</div>
+<div class="box server">SERVER<br>(Web Server)</div>
+</div></section>
+<section><h2>2. A Sample Request and Response</h2>
+<pre>GET /index.html HTTP/1.1
+Host: localhost:8000
+
+HTTP/1.1 200 OK
+Content-Type: text/html</pre></section>
+<section><h2>3. Common Status Codes</h2>
+<table>
+<tr><th>Code</th><th>Meaning</th><th>Group</th></tr>
+<tr><td>200</td><td>OK - page found</td><td>Success</td></tr>
+<tr><td>301</td><td>Moved Permanently</td><td>Redirection</td></tr>
+<tr><td>404</td><td>Not Found</td><td>Client error</td></tr>
+<tr><td>500</td><td>Internal Server Error</td><td>Server error</td></tr>
+</table></section>
+<section><h2>4. GET and POST</h2>
+<div class="two">
+<div><b>GET</b><br>Asks for data. Values show up in the URL.</div>
+<div><b>POST</b><br>Sends data in the request body (like a login form).</div>
+</div></section>
+<p style="text-align:center"><a href="missing.html">Open a missing page</a> &nbsp;|&nbsp;
+<form action="/submit" method="post" style="display:inline"><button type="submit">Send POST request</button></form></p>
+<footer>Prepared by Aryan Singla | Roll No. 2610998527</footer>
+<p style="text-align:center"><a href="index.html">Back to Home</a></p>
+</body>
+</html>
